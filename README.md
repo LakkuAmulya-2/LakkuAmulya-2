@@ -5,7 +5,7 @@
 
 <!-- SECTION A: ANIMATED HEADER -->
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="wave"/>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" wihdth="35" alt="wave"/>
   <h1>Hi, I'm Lakku Amulya</h1>
 
   <a href="https://git.io/typing-svg">
@@ -17,6 +17,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-amulya--lakku-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amulya-lakku)
   [![Email](https://img.shields.io/badge/Email-lakkuamulyareddy2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakkuamulyareddy2@gmail.com)
   [![GitHub](https://img.shields.io/badge/GitHub-LakkuAmulya--2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LakkuAmulya-2)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-amulya--lakku-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://amulya-lakku.vercel.app/)
 
 </div>
 
